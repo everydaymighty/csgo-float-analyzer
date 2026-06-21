@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(New-Item -ItemType Directory -Force \"c:\\\\Users\\\\illum\\\\csgo-float-analyzer\\\\src\\\\types\")",
+      "Bash(Out-Null)",
+      "Bash(New-Item -ItemType Directory -Force \"c:\\\\Users\\\\illum\\\\csgo-float-analyzer\\\\src\\\\lib\")",
+      "Bash(New-Item -ItemType Directory -Force \"c:\\\\Users\\\\illum\\\\csgo-float-analyzer\\\\src\\\\api\")",
+      "Bash(New-Item -ItemType Directory -Force \"c:\\\\Users\\\\illum\\\\csgo-float-analyzer\\\\src\\\\components\")",
+      "Bash(New-Item -ItemType Directory -Force \"c:\\\\Users\\\\illum\\\\csgo-float-analyzer\\\\src\\\\pages\")",
+      "Bash(Write-Output \"Directories created\")",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:5173)",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(node -e ' *)",
+      "PowerShell(Start-Process \"http://localhost:5173\")",
+      "Bash(curl -s \"https://raw.githubusercontent.com/ByMykel/CSGO-API/main/public/api/en/skins.json\")",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); s=d[0]; print\\(json.dumps\\({k:s[k] for k in ['rarity','collections','wears','stattrak']}, indent=2\\)\\)\")"
+    ]
+  }
+}
